@@ -1,0 +1,40 @@
+# 豪华版工作流：包含所有趣味插件
+
+- name: tarot_plugin.TarotPlugin
+  enabled: true
+  order: 10
+
+- name: theme_extractor_plugin.ThemeExtractorPlugin
+  enabled: true
+  order: 11
+
+- name: random_style_clothing_plugin.RandomStyleClothingPlugin
+  enabled: true
+  order: 21
+
+- name: local_food_plugin.LocalFoodPlugin
+  enabled: true
+  order: 22
+
+- name: spirit_animal_plugin.SpiritAnimalPlugin
+  enabled: true
+  order: 31
+
+- name: fun_poem_plugin.FunPoemPlugin
+  enabled: true
+  order: 32
+
+- name: surprise_egg_plugin.SurpriseEggPlugin
+  enabled: true
+  order: 80
+  # 为插件传递独立参数
+  params:
+    trigger_probability: 0.5 # 豪华版有50%的概率触发彩蛋
+
+- name: energymap_plugin.EnergyMapPlugin
+  enabled: true
+  order: 90
+
+- name: farewell_plugin.FarewellPlugin
+  enabled: true
+  order: 100

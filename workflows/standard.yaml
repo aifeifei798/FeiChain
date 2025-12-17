@@ -1,0 +1,25 @@
+# 标准版工作流：核心功能
+
+- name: tarot_plugin.TarotPlugin
+  enabled: true
+  order: 10
+
+- name: theme_extractor_plugin.ThemeExtractorPlugin
+  enabled: true
+  order: 11
+
+- name: random_style_clothing_plugin.RandomStyleClothingPlugin
+  enabled: true
+  order: 21
+
+- name: local_food_plugin.LocalFoodPlugin
+  enabled: true
+  order: 22
+
+- name: energymap_plugin.EnergyMapPlugin
+  enabled: true
+  order: 90
+
+- name: farewell_plugin.FarewellPlugin
+  enabled: true
+  order: 100
